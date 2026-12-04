@@ -1,39 +1,31 @@
-A modern, responsive, and visually appealing personal portfolio website showcasing my skills, projects, education, achievements, and experiences in Web Development, Cybersecurity, and Ethical Hacking.
+# Mayank Majumdar — Portfolio Website
 
-🌟 About This portfolio represents my journey as a passionate technology enthusiast and aspiring Ethical Hacker. The website is designed to highlight my technical skills, projects, certifications, and professional growth while providing an engaging user experience.
+A responsive, dark amber-themed developer portfolio built with plain HTML, CSS and JavaScript.
 
-🔥 Features ✅ Modern and responsive design ✅ Dark/Light mode toggle ✅ Interactive navigation menu ✅ Animated hero section ✅ Detailed About Me section ✅ Dynamic Skills Showcase ✅ Project Portfolio Display ✅ Education Timeline ✅ Achievement & Certification Gallery ✅ Samsung AI Masterclass Event Showcase ✅ Contact Information Section ✅ Mobile-friendly interface 🛠️ Technologies Used Frontend HTML5 CSS3 JavaScript Design & UI Responsive Design CSS Animations Modern UI/UX Principles Google Fonts (Inter) 📂 Project Structure portfolio/ │ ├── index.html ├── style.css ├── java.js │ ├── images/ │ ├── profile.jpeg │ └── event images │ ├── certificates/ │ ├── certificate1.pdf │ ├── certificate2.pdf │ ├── certificate3.pdf │ ├── certificate4.pdf │ ├── certificate5.pdf │ └── certificate6.pdf │ └── README.md 💻 Sections Included 🏠 Home Introduction and personal branding section.
+## Run locally
 
-👨‍💻 About Me Overview of my background, interests, and goals.
+1. Keep `index.html`, `style.css` and `script.js` in the same folder.
+2. Open the folder in Visual Studio Code.
+3. Open `index.html` using the Live Server extension, or double-click it to open it in a browser.
 
-🎯 Skills Displays technical and soft skills including:
+## Personalize before publishing
 
-HTML CSS JavaScript Responsive Design Problem Solving UI/UX Design Critical Thinking Communication Creativity AI Awareness Cybersecurity Fundamentals 📁 Projects Featured projects showcasing:
+- Update public contact details in `script.js` and the corresponding visible links in `index.html` if they change.
+- Replace the project titles, descriptions, technologies and links in the Projects section with your actual projects. The Study Planner and Python Logic Lab cards are clearly labelled as ideas, not finished projects.
+- Add a real profile photo or project screenshots later if you want to make the page more personal.
 
-Personal Portfolio Creative Landing Pages Interactive Web Apps C Programming Projects Python Projects 🎓 Education Bachelor of Computer Applications (BCA) Specialization in Ethical Hacking
+## Site pages
 
-Presidency University, Bengaluru
+- `index.html` — Portfolio home page
+- `404.html` — Custom not-found page; configure the static host to use it for missing routes
+- `privacy.html` and `terms.html` — Site policies
 
-🏆 Achievements Certification gallery with PDF previews.
+The cookie notice remembers the selected preference in browser local storage. The site currently has no analytics or advertising cookies.
 
-🚀 Mega Event Samsung AI Masterclass participation showcase with media gallery.
+## Publishing checklist
 
-📞 Contact Easy ways to connect via:
+- Upload the full asset folders so image, certificate, and download links continue to work.
+- Configure the host's 404 page behavior and verify the site at its deployed URL.
+- Add the canonical deployed URL before publishing a sitemap or crawler sitemap reference.
 
-Email WhatsApp Social Media 🎯 Future Improvements Add backend integration Blog section Project filtering system Downloadable resume Contact form with database More cybersecurity projects Advanced animations 🚀 Getting Started Clone the Repository git clone https://github.com/your-username/portfolio.git Open the Website Simply open:
-
-index.html in your browser.
-
-🤝 Connect With Me 📧 Email: officialmayank269@gmail.com
-
-📱 WhatsApp: +91 8971197309
-
-📸 Instagram: @_mayank.officials
-
-👨‍💻 Author Mayank Majumdar
-
-BCA Student | Ethical Hacking Enthusiast | Web Developer | Cybersecurity Learner
-
-"Building the future, one secure line of code at a time."
-
-⭐ If you like this project, don't forget to star the repository!
+No package installation or build step is required. Google Fonts are loaded online; system fallback fonts are used when unavailable.
